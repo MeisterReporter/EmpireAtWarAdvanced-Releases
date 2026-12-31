@@ -20,7 +20,7 @@ The `.zip` and `.tar.gz` files are the same program without an installer: unpack
 
 ## Updates
 
-The launcher looks here for a newer release, shows its patch notes and asks before it updates. Nothing about you or your computer is sent; the switch is in the patch notes window.
+The launcher looks here for a newer release, shows its patch notes and asks before it updates. It sends nothing but the request for the list; a switch in the patch notes window turns that off.
 
 ## Licence
 
